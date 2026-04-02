@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "544782482335",
+    "project_id": "oficinadigital-bff33",
+    "storage_bucket": "oficinadigital-bff33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:544782482335:android:34c11dd031592f55b69baa",
+        "android_client_info": {
+          "package_name": "com.example.oficina_digital"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1fadFvJVhSZ9niMcVW4uaWCxCPYplcuM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
